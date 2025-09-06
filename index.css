@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.conteiner{
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.navbar{
+    display: flex;
+justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+}
+.p{
+    margin-top: 40px;
+}
+.a{
+    margin-top: 40px;
+}
+.div{
+    padding: 20px;
+    display: flex;
+    margin-top: 50px;
+    justify-content: space-between;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    border: 10px;
+}
+.txt{
+
+    margin-top: 20px;
+}
+.image{
+    margin-top: 90px;
+}
+.why{
+    display: flex;
+    margin-top: 50px;
+    gap: 20px;
+    align-items: center;
+}
+.display{
+    display: flex;
+    gap: 500px;
+    padding: 60px;
+}
+.p1{
+    margin-top: 10px;
+}
+.img5{
+box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+border: 10px;
+}
+.display1{
+    display: flex;
+    justify-content:space-between;
+    margin-top: 50px;
+}
+.d{
+    padding: 20px;
+}
+.p4{
+    margin-top: 10px;
+}
+.card{
+    margin-top: 80px;
+   
+    background-color: #0B7572;
+display: flex;
+justify-content: space-between;
+padding: 30px;
+}
+.txt3{
+    padding: 40px;
+}
+.img6{
+    display: flex; 
+    gap: 100px;
+    background-color: #ffff;
+    border: 1px solid #D7D7DD
+}
